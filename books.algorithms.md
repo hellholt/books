@@ -1,0 +1,11 @@
+# Data Structures and Algorithms
+- *Introduction to Algorithms*
+- *Advanced Algorithms and Data Structures*
+- *The Algorithm Design Manual*
+- *Algorithms + Data Structures = Programs*
+- *The Art of Computer Programming 1: Fundamental Algorithms*
+- *The Art of Computer Programming 2: Seminumerical Algorithms*
+- *The Art of Computer Programming 3: Sorting and Searching*
+- *The Art of Computer Programming 4A: Combinatorial Algorithms, Part 1*
+- *The Art of Computer Programming 4B: Combinatorial Algorithms, Part 2*
+- *Concrete Mathematics*

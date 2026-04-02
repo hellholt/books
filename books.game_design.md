@@ -1,0 +1,23 @@
+# Game Design
+- *Pattern Language for Game Design*
+- *Situational Game Design*
+- *Level Design*
+- *Introduction to Game Systems Design*
+- *Challenges for Game Designers*
+- *Swords & Circuitry*
+- *MUD Game Programming*
+- *Level Up!*
+- *An Architectural Approach to Level Design*
+- *Video Game Level Design*
+- *A Theory of Fun for Game Design*
+- *The Game Design Reader*
+- *Story and Simulations for Serious Games*
+- *The Art of Game Design*
+- *Designing Games*
+- *Procedural Storytelling in Game Design*
+- *Procedural Generation in Game Design*
+- *Game Feel*
+- *Advanced Game Design*
+- *Believable Characters for Computer Games*
+- *Tricks of the Game Programming Gurus*
+- *Data Structures and Algorithms for Game Developers*

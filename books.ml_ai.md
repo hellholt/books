@@ -1,0 +1,14 @@
+# ML & AI
+- *Learn Generative AI With PyTorch*
+- *Machine Learning Production Systems*
+- *Machine Learning Engineering in Action*
+- *Managing Machine Learning Projects*
+- *Machine Learning Algorithms in Depth*
+- *Architecting Data and Machine Learning Platforms*
+- *Natural Language Processing in Action*
+- *Inside Deep Learning*
+- *Grokking Machine Learning*
+- *Multiagent Systems*
+- *Prediction, Learning, and Games*
+- *Grokking Deep Learning*
+- *AI at the Edge*

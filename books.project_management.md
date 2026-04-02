@@ -1,0 +1,14 @@
+# Project Management
+- *Essential Scrum*
+- *Agile Retrospectives*
+- *Scrum Mastery*
+- *Retrospective Antipatterns*
+- *Nonviolent Communication*
+- *Agile Metrics in Action*
+- *Fixing Your Scrum*
+- *Peopleware*
+- *The Goal*
+- *Waltzing With Bears*
+- *User Story Mapping*
+- *Software Estimation Without Guessing*
+- *Software Estimation*

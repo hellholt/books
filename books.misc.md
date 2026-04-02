@@ -1,0 +1,12 @@
+# Miscellaneous
+- *The Federalist Papers*
+- *Meditations and Other Classics of Stoic Philosophy*
+- *The Art of Doing Science and Engineering*
+- *When Einstein Walked With Gödel*
+- *How to Invent Everything*
+- *The Skeptic's Guide to the Future*
+- *Unflattening*
+- *Scale*
+- *CODE*
+- *Technology Strategy Patterns*
+- *The Healthy Programmer*

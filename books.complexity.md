@@ -1,0 +1,11 @@
+# Complexity Science
+- *Chaos*
+- *The Embodied Mind*
+- *Mind in Life*
+- *Foundational Papers in Complexity Science, Vol 1*
+- *Foundational Papers in Complexity Science, Vol 2*
+- *Foundational Papers in Complexity Science, Vol 3*
+- *Foundational Papers in Complexity Science, Vol 4*
+- *History, Big History, and Metahistory*
+- *Worlds Hidden in Plain Sight*
+- *Complexity: A Guided Tour*, by Melanie Mitchell
