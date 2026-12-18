@@ -1,0 +1,962 @@
+- title: Requiem
+  artist: Wolfgang Amadeus Mozart
+  releaseDate: "1971"
+  releaseType: Album
+  averageRating: "4.04"
+  ratingCount: 2k
+  reviewCount: "9"
+  genres:
+    primary:
+      - Classical Period
+      - Requiem
+    secondary: []
+  descriptors:
+    - death
+    - funereal
+    - Christian
+    - orchestral
+    - acoustic
+    - choral
+    - sombre
+    - spiritual
+- title: The Number of the Beast
+  artist: Iron Maiden
+  releaseDate: 22 March 1982
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 26k
+  reviewCount: "508"
+  genres:
+    primary:
+      - Heavy Metal
+    secondary: []
+  descriptors:
+    - energetic
+    - anthemic
+    - melodic
+    - heavy
+    - passionate
+    - epic
+    - history
+    - war
+- title: 'DELTARUNE: Chapters 3+4'
+  artist: Toby Fox
+  releaseDate: 4 June 2025
+  releaseType: Album
+  averageRating: "4.20"
+  ratingCount: "872"
+  reviewCount: "10"
+  genres:
+    primary:
+      - Digital Fusion
+      - Video Game Music
+      - Sequencer & Tracker
+    secondary:
+      - Chiptune
+      - 16-bit
+      - Ambient
+      - Cinematic Classical
+      - Electronic Dance Music
+  descriptors:
+    - television
+    - eclectic
+    - religious
+    - dark
+    - fantasy
+    - nostalgia
+    - instrumental
+    - bittersweet
+- title: Promises
+  artist: Floating Points
+  releaseDate: 26 March 2021
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 21k
+  reviewCount: "172"
+  genres:
+    primary:
+      - Post-Minimalism
+      - Third Stream
+    secondary:
+      - Progressive Electronic
+      - Minimalism
+      - Ambient
+      - Spiritual Jazz
+      - Chamber Jazz
+  descriptors:
+    - instrumental
+    - repetitive
+    - meditative
+    - minimalistic
+    - atmospheric
+    - suite
+    - hypnotic
+    - soothing
+- title: Javelin
+  artist: Sufjan Stevens
+  releaseDate: 6 October 2023
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 18k
+  reviewCount: "188"
+  genres:
+    primary:
+      - Indie Folk
+      - Singer-Songwriter
+      - Chamber Folk
+    secondary:
+      - Folktronica
+  descriptors:
+    - death
+    - LGBTQ
+    - longing
+    - lush
+    - Christian
+    - bittersweet
+    - melancholic
+    - existential
+- title: Trans Europa Express
+  artist: Kraftwerk
+  releaseDate: March 1977
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 19k
+  reviewCount: "228"
+  genres:
+    primary:
+      - Progressive Electronic
+      - Electronic
+    secondary:
+      - Synthpop
+      - Progressive Electronic
+      - Minimal Synth
+      - Berlin School
+  descriptors:
+    - futuristic
+    - mechanical
+    - repetitive
+    - cold
+    - minimalistic
+    - hypnotic
+    - urban
+    - rhythmic
+- title: Born to Run
+  artist: Bruce Springsteen
+  releaseDate: 25 August 1975
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 19k
+  reviewCount: "354"
+  genres:
+    primary:
+      - Heartland Rock
+    secondary:
+      - Singer-Songwriter
+      - Piano Rock
+      - Jersey Shore Sound
+      - Brill Building
+  descriptors:
+    - passionate
+    - triumphant
+    - energetic
+    - melodic
+    - poetic
+    - bittersweet
+    - anthemic
+    - sentimental
+- title: At Folsom Prison
+  artist: Johnny Cash
+  releaseDate: 6 May 1968
+  releaseType: Album
+  averageRating: "4.12"
+  ratingCount: 14k
+  reviewCount: "219"
+  genres:
+    primary:
+      - Country
+      - Outlaw Country
+    secondary:
+      - Outlaw Country
+      - Rockabilly
+      - Traditional Country
+      - Country Folk
+  descriptors:
+    - crime
+    - humorous
+    - sarcastic
+    - death
+    - rebellious
+    - love
+    - bittersweet
+    - passionate
+- title: Nonagon Infinity
+  artist: null
+  releaseDate: 29 April 2016
+  releaseType: Album
+  averageRating: "3.92"
+  ratingCount: 24k
+  reviewCount: "168"
+  genres:
+    primary:
+      - Psychedelic Rock
+      - Garage Rock
+      - Garage Psych
+    secondary:
+      - Heavy Psych
+      - Garage Punk
+      - Krautrock
+      - Progressive Rock
+  descriptors:
+    - energetic
+    - repetitive
+    - psychedelic
+    - uncommon time signatures
+    - science fiction
+    - concept album
+    - lo-fi
+    - occult
+- title: It Takes a Nation of Millions to Hold Us Back
+  artist: Public Enemy
+  releaseDate: 28 June 1988
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 20k
+  reviewCount: "293"
+  genres:
+    primary:
+      - Political Hip Hop
+      - Hardcore Hip Hop
+      - Conscious Hip Hop
+    secondary:
+      - Turntablism
+      - Experimental Hip Hop
+  descriptors:
+    - political
+    - angry
+    - protest
+    - sampling
+    - raw
+    - urban
+    - conscious
+    - energetic
+- title: Blade Runner
+  artist: Vangelis
+  releaseDate: 21 June 1994
+  releaseType: Album
+  averageRating: "4.15"
+  ratingCount: 9k
+  reviewCount: "100"
+  genres:
+    primary:
+      - Progressive Electronic
+      - Film Score
+      - Space Ambient
+    secondary:
+      - New Age
+      - Ambient
+      - Jazz
+      - Crime Jazz
+  descriptors:
+    - futuristic
+    - atmospheric
+    - nocturnal
+    - urban
+    - lonely
+    - rain
+    - melancholic
+    - mysterious
+- title: Love in Us All
+  artist: Pharoah Sanders
+  releaseDate: October 1974
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 5k
+  reviewCount: "34"
+  genres:
+    primary:
+      - Spiritual Jazz
+      - Free Jazz
+    secondary: []
+  descriptors:
+    - love
+    - spiritual
+    - avant-garde
+    - improvisation
+    - passionate
+    - uplifting
+    - acoustic
+    - complex
+- title: 'Clair Obscur: Expedition 33'
+  artist: Lorien Testard
+  releaseDate: 24 April 2025
+  releaseType: Album
+  averageRating: "4.18"
+  ratingCount: "490"
+  reviewCount: "3"
+  genres:
+    primary:
+      - Video Game Music
+      - Classical Crossover
+      - Cinematic Classical
+    secondary:
+      - Neoclassical New Age
+      - Choral
+      - Psybient
+      - French Folk Music
+      - Modern Classical
+  descriptors:
+    - bright
+    - bittersweet
+    - lush
+    - orchestral
+    - melancholic
+    - epic
+    - choral
+    - playful
+- title: Grasa de las capitales
+  artist: Serú Girán
+  releaseDate: 19 August 1979
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 5k
+  reviewCount: "38"
+  genres:
+    primary:
+      - Progressive Rock
+      - Jazz-Rock
+    secondary:
+      - Symphonic Prog
+      - Progressive Pop
+      - Art Rock
+      - Jazz Fusion
+  descriptors:
+    - progressive
+    - melodic
+    - melancholic
+    - conscious
+    - epic
+    - satirical
+    - poetic
+    - complex
+- title: The Roxy Performances
+  artist: The Mothers of Invention
+  releaseDate: 2 February 2018
+  releaseType: Album
+  averageRating: "4.19"
+  ratingCount: "446"
+  reviewCount: "10"
+  genres:
+    primary:
+      - Jazz-Rock
+      - Progressive Rock
+    secondary:
+      - Blues Rock
+      - Avant-Prog
+      - Funk Rock
+      - Comedy Rock
+      - Jazz Fusion
+  descriptors:
+    - playful
+    - complex
+    - progressive
+    - humorous
+    - quirky
+    - satirical
+    - improvisation
+    - sarcastic
+- title: Plastic Beach
+  artist: Gorillaz
+  releaseDate: 9 March 2010
+  releaseType: Album
+  averageRating: "3.87"
+  ratingCount: 37k
+  reviewCount: "272"
+  genres:
+    primary:
+      - Electropop
+      - Art Pop
+    secondary:
+      - Hip Hop
+      - Alternative Dance
+      - Psychedelic Pop
+      - Synthpop
+      - Chillwave
+  descriptors:
+    - eclectic
+    - concept album
+    - warm
+    - summer
+    - conscious
+    - playful
+    - aquatic
+    - melodic
+- title: The Nocturnes
+  artist: Frédéric Chopin
+  releaseDate: October 1967
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 4k
+  reviewCount: "29"
+  genres:
+    primary:
+      - Romanticism
+      - Nocturne
+    secondary: []
+  descriptors:
+    - nocturnal
+    - instrumental
+    - mellow
+    - melancholic
+    - melodic
+    - acoustic
+    - soothing
+    - soft
+- title: Stankonia
+  artist: OutKast
+  releaseDate: 31 October 2000
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 25k
+  reviewCount: "184"
+  genres:
+    primary:
+      - Hip Hop
+    secondary:
+      - Experimental Hip Hop
+      - Dirty South
+      - Funk
+      - Conscious Hip Hop
+      - Pop Rap
+  descriptors:
+    - eclectic
+    - energetic
+    - urban
+    - sexual
+    - playful
+    - passionate
+    - boastful
+    - conscious
+- title: Paul's Boutique
+  artist: Beastie Boys
+  releaseDate: 25 July 1989
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 22k
+  reviewCount: "302"
+  genres:
+    primary:
+      - Hip Hop
+    secondary:
+      - Experimental Hip Hop
+      - Plunderphonics
+      - Mid-School Hip Hop
+  descriptors:
+    - sampling
+    - energetic
+    - humorous
+    - playful
+    - urban
+    - boastful
+    - rhythmic
+    - sexual
+- title: Lanquidity
+  artist: Sun Ra
+  releaseDate: "1978"
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 10k
+  reviewCount: "63"
+  genres:
+    primary:
+      - Jazz Fusion
+    secondary:
+      - Avant-Garde Jazz
+      - Jazz-Funk
+      - Experimental Big Band
+  descriptors:
+    - mysterious
+    - improvisation
+    - surreal
+    - instrumental
+    - hypnotic
+    - psychedelic
+    - atmospheric
+    - spiritual
+- title: Mama's Gun
+  artist: Erykah Badu
+  releaseDate: 21 November 2000
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 11k
+  reviewCount: "78"
+  genres:
+    primary:
+      - Neo-Soul
+    secondary:
+      - Psychedelic Soul
+      - Funk
+      - Soul Jazz
+      - Progressive Soul
+      - Hip Hop Soul
+  descriptors:
+    - lush
+    - mellow
+    - warm
+    - psychedelic
+    - love
+    - rhythmic
+    - soothing
+    - passionate
+- title: Kyuss [Welcome to Sky Valley]
+  artist: Kyuss
+  releaseDate: 28 June 1994
+  releaseType: Album
+  averageRating: "3.94"
+  ratingCount: 20k
+  reviewCount: "236"
+  genres:
+    primary:
+      - Stoner Rock
+      - Stoner Metal
+    secondary:
+      - Heavy Psych
+      - Psychedelic Rock
+  descriptors:
+    - desert
+    - heavy
+    - psychedelic
+    - dense
+    - warm
+    - hypnotic
+    - drugs
+    - rhythmic
+- title: At the Mountains of Madness
+  artist: Electric Masada
+  releaseDate: 22 November 2005
+  releaseType: Album
+  averageRating: "4.17"
+  ratingCount: 3k
+  reviewCount: "58"
+  genres:
+    primary:
+      - Avant-Garde Jazz
+      - Jazz Fusion
+    secondary:
+      - Free Jazz
+      - Klezmer
+      - Brutal Prog
+      - Avant-Garde Metal
+      - Jazz-Rock
+  descriptors:
+    - complex
+    - improvisation
+    - epic
+    - avant-garde
+    - heavy
+    - instrumental
+    - eclectic
+    - chaotic
+- title: Moving Pictures
+  artist: Rush
+  releaseDate: 9 February 1981
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 23k
+  reviewCount: "358"
+  genres:
+    primary:
+      - Progressive Rock
+      - Hard Rock
+    secondary: []
+  descriptors:
+    - technical
+    - complex
+    - energetic
+    - melodic
+    - progressive
+    - uncommon time signatures
+    - philosophical
+    - science fiction
+- title: From Mars to Sirius
+  artist: Gojira
+  releaseDate: 27 September 2005
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 17k
+  reviewCount: "160"
+  genres:
+    primary:
+      - Progressive Metal
+      - Death Metal
+    secondary:
+      - Groove Metal
+      - Sludge Metal
+  descriptors:
+    - heavy
+    - nature
+    - apocalyptic
+    - fantasy
+    - conscious
+    - concept album
+    - science fiction
+    - aggressive
+- title: Mystic Stylez
+  artist: null
+  releaseDate: 25 May 1995
+  releaseType: Album
+  averageRating: "3.97"
+  ratingCount: 13k
+  reviewCount: "86"
+  genres:
+    primary:
+      - Memphis Rap
+      - Horrorcore
+    secondary:
+      - Gangsta Rap
+  descriptors:
+    - crime
+    - satanic
+    - dark
+    - violence
+    - nocturnal
+    - lo-fi
+    - drugs
+    - ominous
+- title: New Plastic Ideas
+  artist: Unwound
+  releaseDate: 18 March 1994
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 12k
+  reviewCount: "58"
+  genres:
+    primary:
+      - Post-Hardcore
+      - Noise Rock
+    secondary:
+      - Post-Rock
+      - Emo
+      - Emocore
+      - Post-Punk
+  descriptors:
+    - noisy
+    - anxious
+    - raw
+    - dissonant
+    - heavy
+    - dark
+    - angry
+    - depressive
+- title: Plastic Surgery Disasters
+  artist: Dead Kennedys
+  releaseDate: 16 November 1982
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 12k
+  reviewCount: "132"
+  genres:
+    primary:
+      - Hardcore Punk
+    secondary:
+      - Anarcho-Punk
+      - Surf Punk
+  descriptors:
+    - satirical
+    - sarcastic
+    - energetic
+    - political
+    - raw
+    - rebellious
+    - humorous
+    - angry
+- title: Arthur or the Decline and Fall of the British Empire
+  artist: The Kinks
+  releaseDate: 10 October 1969
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 11k
+  reviewCount: "209"
+  genres:
+    primary:
+      - Pop Rock
+      - Rock Opera
+    secondary:
+      - Baroque Pop
+      - Psychedelic Pop
+      - Rock Opera
+      - Art Rock
+  descriptors:
+    - satirical
+    - history
+    - sarcastic
+    - melodic
+    - concept album
+    - war
+    - rock opera
+    - political
+- title: Africa / Brass
+  artist: null
+  releaseDate: 1 September 1961
+  releaseType: Album
+  averageRating: "4.00"
+  ratingCount: 7k
+  reviewCount: "61"
+  genres:
+    primary:
+      - Modal Jazz
+      - Post-Bop
+    secondary:
+      - Experimental Big Band
+  descriptors:
+    - instrumental
+    - warm
+    - improvisation
+    - acoustic
+    - complex
+    - technical
+    - nocturnal
+    - dense
+- title: Live in Chicago '23
+  artist: King Gizzard & The Lizard Wizard
+  releaseDate: 31 August 2023
+  releaseType: Album
+  averageRating: "4.18"
+  ratingCount: "609"
+  reviewCount: "11"
+  genres:
+    primary:
+      - Psychedelic Rock
+      - Jam Band
+    secondary:
+      - Jazz-Rock
+      - Psychedelic Pop
+      - Progressive Metal
+      - Garage Rock
+      - Stoner Metal
+  descriptors:
+    - eclectic
+    - progressive
+    - technical
+    - raw
+    - energetic
+    - psychedelic
+    - playful
+    - hypnotic
+- title: Sobrevivendo no inferno
+  artist: Racionais MC's
+  releaseDate: 20 December 1997
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 4k
+  reviewCount: "33"
+  genres:
+    primary:
+      - Conscious Hip Hop
+      - Boom Bap
+      - Hardcore Hip Hop
+    secondary:
+      - Political Hip Hop
+      - G-Funk
+      - Gangsta Rap
+  descriptors:
+    - conscious
+    - urban
+    - crime
+    - political
+    - poetic
+    - sampling
+    - death
+    - drugs
+- title: Bone Machine
+  artist: Tom Waits
+  releaseDate: 8 September 1992
+  releaseType: Album
+  averageRating: "3.97"
+  ratingCount: 14k
+  reviewCount: "208"
+  genres:
+    primary:
+      - Experimental Rock
+      - Singer-Songwriter
+    secondary:
+      - Gothic Country
+      - Blues
+      - Post-Industrial
+      - Americana
+  descriptors:
+    - dark
+    - raw
+    - death
+    - ominous
+    - nocturnal
+    - manic
+    - apocalyptic
+    - eclectic
+- title: Le sacre du printemps
+  artist: Igor Stravinsky
+  releaseDate: September 1958
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 5k
+  reviewCount: "42"
+  genres:
+    primary:
+      - Modern Classical
+      - Ballet
+      - Orchestral Music
+    secondary:
+      - Slavic Folk Music
+  descriptors:
+    - ritualistic
+    - orchestral
+    - dissonant
+    - apocalyptic
+    - instrumental
+    - suspenseful
+    - spring
+    - avant-garde
+- title: Obscura
+  artist: Gorguts
+  releaseDate: 23 June 1998
+  releaseType: Album
+  averageRating: "3.96"
+  ratingCount: 12k
+  reviewCount: "208"
+  genres:
+    primary:
+      - Avant-Garde Metal
+      - Dissonant Death Metal
+      - Technical Death Metal
+    secondary: []
+  descriptors:
+    - technical
+    - dissonant
+    - avant-garde
+    - complex
+    - uncommon time signatures
+    - chaotic
+    - heavy
+    - manic
+- title: Deceit
+  artist: This Heat
+  releaseDate: September 1981
+  releaseType: Album
+  averageRating: "3.93"
+  ratingCount: 19k
+  reviewCount: "208"
+  genres:
+    primary:
+      - Experimental Rock
+      - Post-Punk
+    secondary:
+      - Avant-Prog
+      - Tape Music
+      - Industrial
+      - Krautrock
+      - Sound Collage
+  descriptors:
+    - apocalyptic
+    - anxious
+    - war
+    - avant-garde
+    - political
+    - dark
+    - complex
+    - dissonant
+- title: 'Prince and the Revolution: Live'
+  artist: Prince and The Revolution
+  releaseDate: 15 May 2020
+  releaseType: Album
+  averageRating: "4.19"
+  ratingCount: "816"
+  reviewCount: "6"
+  genres:
+    primary:
+      - Minneapolis Sound
+      - Pop Rock
+      - Progressive Soul
+    secondary:
+      - Synthpop
+      - Funk Rock
+      - Contemporary R&B
+      - Art Pop
+      - Soul
+  descriptors:
+    - passionate
+    - energetic
+    - lush
+    - sexual
+    - sensual
+    - hedonistic
+    - party
+    - romantic
+- title: Cheat Codes
+  artist: Danger Mouse
+  releaseDate: 12 August 2022
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 17k
+  reviewCount: "138"
+  genres:
+    primary:
+      - Conscious Hip Hop
+    secondary:
+      - Boom Bap
+      - Abstract Hip Hop
+      - Jazz Rap
+  descriptors:
+    - sampling
+    - conscious
+    - philosophical
+    - poetic
+    - urban
+    - bittersweet
+    - abstract
+    - rhythmic
+- title: Juju
+  artist: Siouxsie and The Banshees
+  releaseDate: 6 June 1981
+  releaseType: Album
+  averageRating: "3.96"
+  ratingCount: 16k
+  reviewCount: "152"
+  genres:
+    primary:
+      - Gothic Rock
+      - Post-Punk
+    secondary:
+      - Neo-Psychedelia
+      - Art Rock
+      - Deathrock
+  descriptors:
+    - nocturnal
+    - dark
+    - mysterious
+    - energetic
+    - rhythmic
+    - anxious
+    - surreal
+    - psychedelic
+- title: The Freewheelin' Bob Dylan
+  artist: Bob Dylan
+  releaseDate: 27 May 1963
+  releaseType: Album
+  averageRating: "3.92"
+  ratingCount: 25k
+  reviewCount: "426"
+  genres:
+    primary:
+      - Contemporary Folk
+      - Singer-Songwriter
+    secondary:
+      - Acoustic Blues
+      - Talking Blues
+  descriptors:
+    - poetic
+    - acoustic
+    - protest
+    - political
+    - conscious
+    - mellow
+    - introspective
+    - autumn

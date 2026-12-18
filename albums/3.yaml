@@ -1,0 +1,972 @@
+- title: Magical Mystery Tour
+  artist: The Beatles
+  releaseDate: 27 November 1967
+  releaseType: Album
+  averageRating: "4.07"
+  ratingCount: 43k
+  reviewCount: "628"
+  genres:
+    primary:
+      - Psychedelic Pop
+      - Pop Rock
+      - Television Music
+    secondary:
+      - Psychedelic Rock
+      - Sunshine Pop
+      - Baroque Pop
+      - Art Rock
+      - Art Pop
+  descriptors:
+    - psychedelic
+    - melodic
+    - playful
+    - surreal
+    - lush
+    - quirky
+    - summer
+    - love
+- title: XO
+  artist: Elliott Smith
+  releaseDate: 25 August 1998
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 21k
+  reviewCount: "181"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Indie Pop
+    secondary:
+      - Chamber Pop
+      - Indie Folk
+      - Indie Rock
+  descriptors:
+    - bittersweet
+    - melancholic
+    - melodic
+    - poetic
+    - alienation
+    - introspective
+    - warm
+    - love
+- title: Ram
+  artist: Paul McCartney
+  releaseDate: 17 May 1971
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 16k
+  reviewCount: "275"
+  genres:
+    primary:
+      - Pop Rock
+    secondary:
+      - Folk Pop
+      - Progressive Pop
+      - Blues Rock
+      - Art Pop
+      - Psychedelic Pop
+  descriptors:
+    - playful
+    - warm
+    - melodic
+    - pastoral
+    - quirky
+    - eclectic
+    - spring
+    - uplifting
+- title: Demon Days
+  artist: Gorillaz
+  releaseDate: 24 May 2005
+  releaseType: Album
+  averageRating: "3.89"
+  ratingCount: 47k
+  reviewCount: "335"
+  genres:
+    primary:
+      - Art Pop
+      - Alternative Rock
+      - Trip Hop
+    secondary:
+      - Hip Hop
+      - Alternative Rock
+      - Alternative Dance
+      - Electronic
+      - Trip Hop
+  descriptors:
+    - eclectic
+    - melancholic
+    - political
+    - lonely
+    - urban
+    - conscious
+    - cryptic
+    - concept album
+- title: Speaking in Tongues
+  artist: Talking Heads
+  releaseDate: 1 June 1983
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 26k
+  reviewCount: "207"
+  genres:
+    primary:
+      - New Wave
+      - Synth Funk
+    secondary:
+      - Mutant Disco
+      - Art Rock
+      - Synth Funk
+      - Dance-Punk
+      - Funk Rock
+  descriptors:
+    - rhythmic
+    - playful
+    - energetic
+    - quirky
+    - party
+    - sarcastic
+    - anxious
+    - urban
+- title: Zombie
+  artist: Fela Kuti
+  releaseDate: "1977"
+  releaseType: Album
+  averageRating: "4.05"
+  ratingCount: 10k
+  reviewCount: "99"
+  genres:
+    primary:
+      - Afrobeat
+    secondary:
+      - Jazz-Funk
+  descriptors:
+    - protest
+    - energetic
+    - rhythmic
+    - political
+    - rebellious
+    - repetitive
+    - conscious
+    - passionate
+- title: The Fire This Time
+  artist: null
+  releaseDate: September 2002
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 4k
+  reviewCount: "50"
+  genres:
+    primary:
+      - IDM
+      - Spoken Word
+      - Audio Documentary
+    secondary:
+      - Field Recordings
+      - Ambient Techno
+      - Ambient
+      - Dark Ambient
+      - Arabic Classical Music
+  descriptors:
+    - war
+    - history
+    - political
+    - disturbing
+    - educational
+    - violence
+    - death
+    - concept album
+- title: Maggot Brain
+  artist: Funkadelic
+  releaseDate: 12 July 1971
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 24k
+  reviewCount: "221"
+  genres:
+    primary:
+      - Funk Rock
+      - Psychedelic Rock
+      - Funk
+    secondary:
+      - Psychedelic Soul
+      - Psychedelic Rock
+      - Acid Rock
+      - Progressive Soul
+  descriptors:
+    - psychedelic
+    - rhythmic
+    - apocalyptic
+    - hypnotic
+    - passionate
+    - political
+    - drugs
+    - playful
+- title: Getz / Gilberto
+  artist: Stan Getz & João Gilberto
+  releaseDate: March 1964
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 18k
+  reviewCount: "173"
+  genres:
+    primary:
+      - Bossa nova
+      - Samba-jazz
+    secondary:
+      - Cool Jazz
+      - Samba-canção
+  descriptors:
+    - mellow
+    - tropical
+    - warm
+    - summer
+    - soft
+    - romantic
+    - peaceful
+    - calm
+- title: Hejira
+  artist: Joni Mitchell
+  releaseDate: 22 November 1976
+  releaseType: Album
+  averageRating: "4.05"
+  ratingCount: 10k
+  reviewCount: "158"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Folk Rock
+    secondary:
+      - Jazz Fusion
+      - Progressive Folk
+      - Jazz-Rock
+  descriptors:
+    - poetic
+    - introspective
+    - melancholic
+    - calm
+    - warm
+    - lonely
+    - mellow
+    - pastoral
+- title: The Name of This Band Is Talking Heads
+  artist: Talking Heads
+  releaseDate: 24 March 1982
+  releaseType: Album
+  averageRating: "4.22"
+  ratingCount: 7k
+  reviewCount: "112"
+  genres:
+    primary:
+      - New Wave
+      - Post-Punk
+      - Art Punk
+    secondary:
+      - Art Rock
+      - Funk Rock
+      - Funk
+  descriptors:
+    - playful
+    - energetic
+    - anxious
+    - rhythmic
+    - sarcastic
+    - humorous
+    - quirky
+    - urban
+- title: After the Night
+  artist: 파란노을
+  releaseDate: 25 March 2023
+  releaseType: Album
+  averageRating: "4.21"
+  ratingCount: 6k
+  reviewCount: "76"
+  genres:
+    primary:
+      - Shoegaze
+      - Indie Rock
+      - Emo
+    secondary:
+      - Noise Pop
+      - Neo-Psychedelia
+      - Noise Rock
+      - Post-Rock
+  descriptors:
+    - noisy
+    - sentimental
+    - dense
+    - passionate
+    - atmospheric
+    - melancholic
+    - psychedelic
+    - melodic
+- title: Vaudeville Villain
+  artist: Viktor Vaughn
+  releaseDate: 16 September 2003
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 18k
+  reviewCount: "101"
+  genres:
+    primary:
+      - Abstract Hip Hop
+    secondary:
+      - Hardcore Hip Hop
+      - Experimental Hip Hop
+      - Glitch Hop
+      - Boom Bap
+  descriptors:
+    - ominous
+    - futuristic
+    - sampling
+    - dark
+    - humorous
+    - nocturnal
+    - urban
+    - cold
+- title: Thick as a Brick
+  artist: Jethro Tull
+  releaseDate: 3 March 1972
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 17k
+  reviewCount: "296"
+  genres:
+    primary:
+      - Progressive Rock
+    secondary:
+      - Folk Rock
+      - Progressive Folk
+      - Satire
+      - Avant-Prog
+  descriptors:
+    - satirical
+    - complex
+    - concept album
+    - progressive
+    - suite
+    - epic
+    - sarcastic
+    - technical
+- title: IX. Symphonie
+  artist: Ludwig van Beethoven
+  releaseDate: "1963"
+  releaseType: Album
+  averageRating: "4.07"
+  ratingCount: 4k
+  reviewCount: "27"
+  genres:
+    primary:
+      - Romanticism
+      - Symphony
+    secondary:
+      - Choral Symphony
+      - Classical Period
+      - Choral
+  descriptors:
+    - orchestral
+    - triumphant
+    - epic
+    - uplifting
+    - acoustic
+    - melodic
+    - passionate
+    - choral
+- title: 'The Long Goodbye: LCD Soundsystem Live at Madison Square Garden'
+  artist: LCD Soundsystem
+  releaseDate: 19 April 2014
+  releaseType: Album
+  averageRating: "4.23"
+  ratingCount: 3k
+  reviewCount: "29"
+  genres:
+    primary:
+      - Indietronica
+      - Dance-Punk
+      - Alternative Dance
+    secondary:
+      - New Rave
+      - New Wave
+      - Synthpop
+      - Alternative Dance
+      - Post-Punk Revival
+  descriptors:
+    - energetic
+    - bittersweet
+    - rhythmic
+    - passionate
+    - futuristic
+    - sarcastic
+    - urban
+    - eclectic
+- title: Raw Power
+  artist: The Stooges
+  releaseDate: 7 February 1973
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 22k
+  reviewCount: "413"
+  genres:
+    primary:
+      - Proto-Punk
+      - Garage Rock
+      - Hard Rock
+    secondary:
+      - Noise Rock
+      - Glam Rock
+  descriptors:
+    - raw
+    - noisy
+    - energetic
+    - sexual
+    - lo-fi
+    - rebellious
+    - heavy
+    - hedonistic
+- title: Yankee Hotel Foxtrot
+  artist: Wilco
+  releaseDate: 23 April 2002
+  releaseType: Album
+  averageRating: "3.94"
+  ratingCount: 32k
+  reviewCount: "437"
+  genres:
+    primary:
+      - Indie Rock
+      - Art Rock
+    secondary:
+      - Americana
+      - Alt-Country
+      - Art Rock
+      - Post-Rock
+  descriptors:
+    - bittersweet
+    - melancholic
+    - poetic
+    - sentimental
+    - melodic
+    - autumn
+    - love
+    - introspective
+- title: The New Sound
+  artist: Geordie Greep
+  releaseDate: 4 October 2024
+  releaseType: Album
+  averageRating: "3.96"
+  ratingCount: 26k
+  reviewCount: "348"
+  genres:
+    primary:
+      - Jazz-Rock
+      - Progressive Rock
+      - Art Rock
+    secondary:
+      - Latin Rock
+      - Avant-Prog
+      - Jazz Fusion
+      - Samba
+  descriptors:
+    - satirical
+    - manic
+    - sexual
+    - progressive
+    - technical
+    - energetic
+    - complex
+    - lush
+- title: Fresh Fruit for Rotting Vegetables
+  artist: Dead Kennedys
+  releaseDate: 2 September 1980
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 24k
+  reviewCount: "325"
+  genres:
+    primary:
+      - Hardcore Punk
+      - Punk Rock
+    secondary:
+      - Surf Punk
+      - Anarcho-Punk
+  descriptors:
+    - political
+    - satirical
+    - energetic
+    - sarcastic
+    - rebellious
+    - humorous
+    - raw
+    - manic
+- title: Sticky Fingers
+  artist: The Rolling Stones
+  releaseDate: 23 April 1971
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 24k
+  reviewCount: "411"
+  genres:
+    primary:
+      - Blues Rock
+    secondary:
+      - Country Rock
+      - Hard Rock
+      - Rhythm & Blues
+  descriptors:
+    - drugs
+    - sexual
+    - hedonistic
+    - energetic
+    - raw
+    - rebellious
+    - passionate
+    - melodic
+- title: Cosmo's Factory
+  artist: Creedence Clearwater Revival
+  releaseDate: 25 July 1970
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 15k
+  reviewCount: "247"
+  genres:
+    primary:
+      - Swamp Rock
+    secondary:
+      - Blues Rock
+      - Country Rock
+      - Rock & Roll
+  descriptors:
+    - energetic
+    - melodic
+    - passionate
+    - raw
+    - playful
+    - political
+    - conscious
+    - uplifting
+- title: アダンの風
+  artist: 青葉市子
+  releaseDate: 2 December 2020
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 20k
+  reviewCount: "129"
+  genres:
+    primary:
+      - Chamber Folk
+      - Singer-Songwriter
+    secondary:
+      - Ambient
+      - New Age
+      - Nature Recordings
+  descriptors:
+    - peaceful
+    - aquatic
+    - ethereal
+    - nature
+    - soothing
+    - lush
+    - calm
+    - soft
+- title: Pastel Blues
+  artist: Nina Simone
+  releaseDate: October 1965
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 12k
+  reviewCount: "90"
+  genres:
+    primary:
+      - Vocal Jazz
+      - Soul
+      - Rhythm & Blues
+    secondary:
+      - Blues
+      - Piano Blues
+  descriptors:
+    - passionate
+    - melancholic
+    - melodic
+    - conscious
+    - sombre
+    - spiritual
+    - longing
+    - love
+- title: Weezer [Blue Album]
+  artist: Weezer
+  releaseDate: 10 May 1994
+  releaseType: Album
+  averageRating: "3.86"
+  ratingCount: 49k
+  reviewCount: "647"
+  genres:
+    primary:
+      - Power Pop
+      - Alternative Rock
+    secondary:
+      - Geek Rock
+      - Pop Punk
+      - Emo
+  descriptors:
+    - melodic
+    - energetic
+    - bittersweet
+    - playful
+    - summer
+    - anthemic
+    - introspective
+    - lonely
+- title: "0"
+  artist: 青葉市子
+  releaseDate: 23 October 2013
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 14k
+  reviewCount: "63"
+  genres:
+    primary:
+      - Contemporary Folk
+      - Singer-Songwriter
+    secondary:
+      - Field Recordings
+      - Avant-Folk
+      - Progressive Folk
+  descriptors:
+    - soft
+    - calm
+    - acoustic
+    - sparse
+    - soothing
+    - warm
+    - minimalistic
+    - melodic
+- title: Live at Massey Hall 1971
+  artist: Neil Young
+  releaseDate: 13 March 2007
+  releaseType: Album
+  averageRating: "4.22"
+  ratingCount: 4k
+  reviewCount: "128"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Contemporary Folk
+    secondary:
+      - Folk Rock
+      - Country
+  descriptors:
+    - acoustic
+    - melancholic
+    - passionate
+    - bittersweet
+    - pastoral
+    - poetic
+    - sentimental
+    - autumn
+- title: Led Zeppelin
+  artist: Led Zeppelin
+  releaseDate: 12 January 1969
+  releaseType: Album
+  averageRating: "3.91"
+  ratingCount: 41k
+  reviewCount: "649"
+  genres:
+    primary:
+      - Hard Rock
+      - Blues Rock
+    secondary:
+      - Psychedelic Rock
+  descriptors:
+    - energetic
+    - heavy
+    - sexual
+    - raw
+    - passionate
+    - hedonistic
+    - rebellious
+    - boastful
+- title: Crooked Rain, Crooked Rain
+  artist: Pavement
+  releaseDate: 14 February 1994
+  releaseType: Album
+  averageRating: "3.96"
+  ratingCount: 26k
+  reviewCount: "297"
+  genres:
+    primary:
+      - Indie Rock
+      - Slacker Rock
+    secondary:
+      - Noise Pop
+  descriptors:
+    - playful
+    - bittersweet
+    - sarcastic
+    - melodic
+    - satirical
+    - cryptic
+    - summer
+    - energetic
+- title: Blackwater Park
+  artist: Opeth
+  releaseDate: 12 March 2001
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 22k
+  reviewCount: "321"
+  genres:
+    primary:
+      - Progressive Metal
+    secondary:
+      - Death Metal
+      - Progressive Rock
+      - Dark Folk
+  descriptors:
+    - sombre
+    - dark
+    - atmospheric
+    - heavy
+    - progressive
+    - ominous
+    - melancholic
+    - cold
+- title: Moment of Truth
+  artist: Gang Starr
+  releaseDate: 31 March 1998
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 10k
+  reviewCount: "115"
+  genres:
+    primary:
+      - Boom Bap
+    secondary:
+      - Conscious Hip Hop
+      - Jazz Rap
+      - Turntablism
+  descriptors:
+    - optimistic
+    - urban
+    - philosophical
+    - sampling
+    - conscious
+    - rhythmic
+    - boastful
+    - introspective
+- title: Selected Ambient Works Volume II
+  artist: Aphex Twin
+  releaseDate: 7 March 1994
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 28k
+  reviewCount: "294"
+  genres:
+    primary:
+      - Ambient
+      - Electronic
+    secondary:
+      - Dark Ambient
+      - Ambient Techno
+      - Drone
+  descriptors:
+    - atmospheric
+    - mysterious
+    - ominous
+    - surreal
+    - instrumental
+    - minimalistic
+    - ethereal
+    - dark
+- title: The Kinks Are the Village Green Preservation Society
+  artist: The Kinks
+  releaseDate: 22 November 1968
+  releaseType: Album
+  averageRating: "4.00"
+  ratingCount: 18k
+  reviewCount: "365"
+  genres:
+    primary:
+      - Pop Rock
+    secondary:
+      - Baroque Pop
+      - Psychedelic Pop
+      - Sunshine Pop
+      - Folk Rock
+      - Folk Pop
+  descriptors:
+    - melodic
+    - bittersweet
+    - warm
+    - pastoral
+    - summer
+    - sentimental
+    - quirky
+    - concept album
+- title: The Fragile
+  artist: Nine Inch Nails
+  releaseDate: 21 September 1999
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 19k
+  reviewCount: "264"
+  genres:
+    primary:
+      - Industrial Rock
+      - Art Rock
+      - Alternative Rock
+    secondary:
+      - Industrial Metal
+      - Post-Rock
+      - Ambient
+  descriptors:
+    - dark
+    - depressive
+    - sombre
+    - angry
+    - introspective
+    - noisy
+    - atmospheric
+    - existential
+- title: The Life of Pablo
+  artist: Kanye West
+  releaseDate: 14 February 2016
+  releaseType: Album
+  averageRating: "3.82"
+  ratingCount: 61k
+  reviewCount: "403"
+  genres:
+    primary:
+      - Pop Rap
+      - Experimental Hip Hop
+    secondary:
+      - Contemporary R&B
+      - Trap
+      - Experimental Hip Hop
+      - Art Pop
+  descriptors:
+    - boastful
+    - religious
+    - sexual
+    - vulgar
+    - manic
+    - sampling
+    - eclectic
+    - passionate
+- title: Roseland NYC Live
+  artist: Portishead
+  releaseDate: 2 November 1998
+  releaseType: Album
+  averageRating: "4.20"
+  ratingCount: 7k
+  reviewCount: "76"
+  genres:
+    primary:
+      - Trip Hop
+    secondary:
+      - Acid Jazz
+      - Psychedelic Rock
+  descriptors:
+    - mysterious
+    - melancholic
+    - anxious
+    - nocturnal
+    - dark
+    - orchestral
+    - atmospheric
+    - sombre
+- title: Ghosts of the Great Highway
+  artist: Sun Kil Moon
+  releaseDate: 4 November 2003
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 13k
+  reviewCount: "111"
+  genres:
+    primary:
+      - Folk Rock
+      - Singer-Songwriter
+    secondary:
+      - Alt-Country
+      - Slowcore
+  descriptors:
+    - melancholic
+    - sports
+    - bittersweet
+    - sad
+    - mellow
+    - pastoral
+    - death
+    - introspective
+- title: Live at Revolution Hall
+  artist: Adrianne Lenker
+  releaseDate: 24 April 2025
+  releaseType: Album
+  averageRating: "4.22"
+  ratingCount: 1k
+  reviewCount: "25"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Indie Folk
+    secondary:
+      - Field Recordings
+      - Tape Music
+      - Spoken Word
+      - Chamber Folk
+      - Sound Collage
+  descriptors:
+    - lo-fi
+    - poetic
+    - LGBTQ
+    - atmospheric
+    - acoustic
+    - bittersweet
+    - sentimental
+    - passionate
+- title: Repetition
+  artist: Unwound
+  releaseDate: 9 April 1996
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 14k
+  reviewCount: "77"
+  genres:
+    primary:
+      - Post-Hardcore
+      - Noise Rock
+      - Post-Punk
+    secondary:
+      - Post-Punk
+      - Art Punk
+      - Emo
+  descriptors:
+    - repetitive
+    - anxious
+    - dissonant
+    - noisy
+    - rhythmic
+    - apathetic
+    - cryptic
+    - raw
+- title: 'The Bootleg Series Vol. 4: Live 1966 - The "Royal Albert Hall" Concert'
+  artist: Bob Dylan
+  releaseDate: 13 October 1998
+  releaseType: Album
+  averageRating: "4.20"
+  ratingCount: 5k
+  reviewCount: "148"
+  genres:
+    primary:
+      - Folk Rock
+      - Contemporary Folk
+      - Singer-Songwriter
+    secondary:
+      - Blues Rock
+      - Electric Blues
+  descriptors:
+    - raw
+    - poetic
+    - passionate
+    - acoustic
+    - energetic
+    - cryptic
+    - political
+    - psychedelic

@@ -1,0 +1,987 @@
+toolu_01KdRAFFecccbbXQRc8xxghb. Each tool_use block must have a corresponding tool_result block in the next message."}}
+
+---
+- title: Thriller
+  artist: Michael Jackson
+  releaseDate: 30 November 1982
+  releaseType: Album
+  averageRating: '4.02'
+  ratingCount: 35k
+  reviewCount: '401'
+  genres:
+    primary:
+    - Contemporary R&B
+    - Dance-Pop
+    - Pop
+    secondary:
+    - Disco
+    - Funk
+    - Synth Funk
+    - Pop Soul
+  descriptors:
+  - romantic
+  - energetic
+  - melodic
+  - party
+  - rhythmic
+  - playful
+  - love
+  - passionate
+- title: Pink Floyd at Pompeii - MCMLXXII
+  artist: Pink Floyd
+  releaseDate: 2 May 2025
+  releaseType: Album
+  averageRating: '4.33'
+  ratingCount: 2k
+  reviewCount: '17'
+  genres:
+    primary:
+    - Space Rock
+    - Progressive Rock
+    - Film Soundtrack
+    secondary:
+    - Experimental Rock
+    - Jam Band
+    - Ambient
+    - Krautrock
+  descriptors:
+  - atmospheric
+  - psychedelic
+  - progressive
+  - epic
+  - hypnotic
+  - improvisation
+  - ominous
+  - mysterious
+- title: The Bends
+  artist: Radiohead
+  releaseDate: 13 March 1995
+  releaseType: Album
+  averageRating: '3.88'
+  ratingCount: 79k
+  reviewCount: '953'
+  genres:
+    primary:
+    - Alternative Rock
+    - Post-Britpop
+    secondary:
+    - Britpop
+    - Post-Britpop
+  descriptors:
+  - melancholic
+  - lonely
+  - melodic
+  - anxious
+  - bittersweet
+  - introspective
+  - alienation
+  - existential
+- title: Untrue
+  artist: Burial
+  releaseDate: 5 November 2007
+  releaseType: Album
+  averageRating: '4.00'
+  ratingCount: 36k
+  reviewCount: '367'
+  genres:
+    primary:
+    - Future Garage
+    - Dubstep
+    secondary:
+    - Ambient
+    - 2-Step
+  descriptors:
+  - urban
+  - nocturnal
+  - atmospheric
+  - lonely
+  - melancholic
+  - sampling
+  - cold
+  - mysterious
+- title: Siamese Dream
+  artist:
+  releaseDate: 26 July 1993
+  releaseType: Album
+  averageRating: '4.01'
+  ratingCount: 38k
+  reviewCount: '559'
+  genres:
+    primary:
+    - Alternative Rock
+    secondary:
+    - Shoegaze
+    - Grunge
+    - Dream Pop
+  descriptors:
+  - bittersweet
+  - melancholic
+  - dense
+  - introspective
+  - noisy
+  - melodic
+  - passionate
+  - heavy
+- title: Mingus Ah Um
+  artist: Charles Mingus
+  releaseDate: 14 September 1959
+  releaseType: Album
+  averageRating: '4.08'
+  ratingCount: 19k
+  reviewCount: '185'
+  genres:
+    primary:
+    - Post-Bop
+    secondary:
+    - Hard Bop
+    - Cool Jazz
+  descriptors:
+  - instrumental
+  - energetic
+  - passionate
+  - acoustic
+  - playful
+  - improvisation
+  - complex
+  - melodic
+- title: ATLiens
+  artist: OutKast
+  releaseDate: 27 August 1996
+  releaseType: Album
+  averageRating: '4.06'
+  ratingCount: 23k
+  reviewCount: '147'
+  genres:
+    primary:
+    - Hip Hop
+    secondary:
+    - Conscious Hip Hop
+    - Neo-Soul
+    - Trip Hop
+  descriptors:
+  - mellow
+  - urban
+  - atmospheric
+  - conscious
+  - nocturnal
+  - science fiction
+  - philosophical
+  - rhythmic
+- title: Flower Boy
+  artist: Tyler, The Creator
+  releaseDate: 21 July 2017
+  releaseType: Album
+  averageRating: '3.91'
+  ratingCount: 59k
+  reviewCount: '334'
+  genres:
+    primary:
+    - Hip Hop
+    - Neo-Soul
+    secondary:
+    - Neo-Soul
+    - Synth Funk
+    - Alternative R&B
+    - Pop Rap
+    - Neo-Psychedelia
+  descriptors:
+  - introspective
+  - lush
+  - lonely
+  - LGBTQ
+  - warm
+  - summer
+  - love
+  - longing
+- title: Titanic Rising
+  artist: Weyes Blood
+  releaseDate: 5 April 2019
+  releaseType: Album
+  averageRating: '4.00'
+  ratingCount: 34k
+  reviewCount: '281'
+  genres:
+    primary:
+    - Baroque Pop
+    - Art Pop
+    secondary:
+    - Progressive Pop
+    - Dream Pop
+    - Psychedelic Pop
+    - Soft Rock
+    - Singer-Songwriter
+  descriptors:
+  - lush
+  - ethereal
+  - melodic
+  - longing
+  - romantic
+  - soft
+  - bittersweet
+  - love
+- title: Geogaddi
+  artist: Boards of Canada
+  releaseDate: 18 February 2002
+  releaseType: Album
+  averageRating: '4.04'
+  ratingCount: 28k
+  reviewCount: '274'
+  genres:
+    primary:
+    - IDM
+    - Downtempo
+    secondary:
+    - Ambient
+    - Downtempo
+    - Ambient Techno
+    - Illbient
+    - Radio Broadcast Recordings
+  descriptors:
+  - mysterious
+  - psychedelic
+  - surreal
+  - atmospheric
+  - ominous
+  - hypnotic
+  - sampling
+  - instrumental
+- title: You Will Never Know Why
+  artist: Sweet Trip
+  releaseDate: 28 September 2009
+  releaseType: Album
+  averageRating: '4.05'
+  ratingCount: 23k
+  reviewCount: '120'
+  genres:
+    primary:
+    - Indie Pop
+    - Dream Pop
+    - Indie Rock
+    secondary:
+    - Indietronica
+    - Progressive Pop
+    - Twee Pop
+    - Neo-Psychedelia
+    - Shoegaze
+  descriptors:
+  - bittersweet
+  - melancholic
+  - ethereal
+  - melodic
+  - mellow
+  - love
+  - lush
+  - soothing
+- title: The Smile Sessions
+  artist: The Beach Boys
+  releaseDate: 1 November 2011
+  releaseType: Album
+  averageRating: '4.25'
+  ratingCount: 13k
+  reviewCount: '238'
+  genres:
+    primary:
+    - Baroque Pop
+    - Psychedelic Pop
+    - Progressive Pop
+    secondary:
+    - Sunshine Pop
+    - Sound Collage
+    - Art Pop
+  descriptors:
+  - psychedelic
+  - playful
+  - surreal
+  - melodic
+  - complex
+  - avant-garde
+  - Wall of Sound
+  - lush
+- title: Ready to Die
+  artist: The Notorious B.I.G.
+  releaseDate: 13 September 1994
+  releaseType: Album
+  averageRating: '4.04'
+  ratingCount: 26k
+  reviewCount: '301'
+  genres:
+    primary:
+    - Gangsta Rap
+    - Boom Bap
+    secondary:
+    - G-Funk
+    - Mafioso Rap
+  descriptors:
+  - crime
+  - boastful
+  - sexual
+  - urban
+  - vulgar
+  - drugs
+  - nihilistic
+  - violence
+- title: Fôrça bruta
+  artist: Jorge Ben
+  releaseDate: September 1970
+  releaseType: Album
+  averageRating: '4.13'
+  ratingCount: 8k
+  reviewCount: '60'
+  genres:
+    primary:
+    - Samba Soul
+    - MPB
+    - Samba-rock
+    secondary: []
+  descriptors:
+  - uplifting
+  - passionate
+  - tropical
+  - playful
+  - summer
+  - warm
+  - happy
+  - romantic
+- title: The Miseducation of Lauryn Hill
+  artist: Lauryn Hill
+  releaseDate: 25 August 1998
+  releaseType: Album
+  averageRating: '4.04'
+  ratingCount: 25k
+  reviewCount: '229'
+  genres:
+    primary:
+    - Neo-Soul
+    - Hip Hop
+    - Contemporary R&B
+    secondary:
+    - Conscious Hip Hop
+    - Boom Bap
+    - Hip Hop Soul
+  descriptors:
+  - love
+  - Christian
+  - warm
+  - romantic
+  - conscious
+  - breakup
+  - urban
+  - passionate
+- title: On the Beach
+  artist: Neil Young
+  releaseDate: 19 July 1974
+  releaseType: Album
+  averageRating: '4.08'
+  ratingCount: 18k
+  reviewCount: '352'
+  genres:
+    primary:
+    - Singer-Songwriter
+    - Country Rock
+    - Folk Rock
+    secondary:
+    - Blues Rock
+  descriptors:
+  - melancholic
+  - introspective
+  - mellow
+  - sombre
+  - lonely
+  - poetic
+  - alienation
+  - sentimental
+- title: El jardín de los presentes
+  artist: Invisible
+  releaseDate: 29 September 1976
+  releaseType: Album
+  averageRating: '4.10'
+  ratingCount: 12k
+  reviewCount: '119'
+  genres:
+    primary:
+    - Progressive Rock
+    - Art Rock
+    secondary:
+    - Jazz-Rock
+    - Psychedelic Rock
+  descriptors:
+  - poetic
+  - mellow
+  - melancholic
+  - progressive
+  - complex
+  - passionate
+  - existential
+  - melodic
+- title: Jenny Death
+  artist: Death Grips
+  releaseDate: 19 March 2015
+  releaseType: Album
+  averageRating: '4.05'
+  ratingCount: 23k
+  reviewCount: '69'
+  genres:
+    primary:
+    - Noise Rock
+    - Experimental Hip Hop
+    - Industrial Hip Hop
+    secondary:
+    - Synth Punk
+    - Hardcore Hip Hop
+    - Experimental Rock
+    - Digital Hardcore
+    - Post-Hardcore
+  descriptors:
+  - noisy
+  - manic
+  - abstract
+  - aggressive
+  - raw
+  - misanthropic
+  - nihilistic
+  - cryptic
+- title: Discipline
+  artist: King Crimson
+  releaseDate: 22 September 1981
+  releaseType: Album
+  averageRating: '4.04'
+  ratingCount: 25k
+  reviewCount: '285'
+  genres:
+    primary:
+    - Art Rock
+    - Progressive Rock
+    - New Wave
+    secondary:
+    - Avant-Prog
+    - Math Rock
+    - Funk Rock
+  descriptors:
+  - uncommon time signatures
+  - technical
+  - rhythmic
+  - complex
+  - anxious
+  - progressive
+  - quirky
+  - energetic
+- title: Black on Both Sides
+  artist: Mos Def
+  releaseDate: 12 October 1999
+  releaseType: Album
+  averageRating: '4.07'
+  ratingCount: 19k
+  reviewCount: '162'
+  genres:
+    primary:
+    - Conscious Hip Hop
+    secondary:
+    - Boom Bap
+    - Neo-Soul
+    - Jazz Rap
+  descriptors:
+  - conscious
+  - political
+  - urban
+  - rhythmic
+  - passionate
+  - uplifting
+  - poetic
+  - boastful
+- title: We Got It From Here… Thank You 4 Your Service
+  artist: A Tribe Called Quest
+  releaseDate: 11 November 2016
+  releaseType: Album
+  averageRating: '4.05'
+  ratingCount: 22k
+  reviewCount: '132'
+  genres:
+    primary:
+    - Conscious Hip Hop
+    - Jazz Rap
+    secondary:
+    - Political Hip Hop
+    - Boom Bap
+    - Neo-Psychedelia
+  descriptors:
+  - political
+  - conscious
+  - bittersweet
+  - sampling
+  - urban
+  - rhythmic
+  - mellow
+  - death
+- title: Silent Hill 2
+  artist: 山岡晃
+  releaseDate: 3 October 2001
+  releaseType: Album
+  averageRating: '4.25'
+  ratingCount: 12k
+  reviewCount: '112'
+  genres:
+    primary:
+    - Video Game Music
+    - Ambient
+    secondary:
+    - Trip Hop
+    - Dark Ambient
+    - Alternative Rock
+    - Industrial
+    - Illbient
+  descriptors:
+  - ominous
+  - atmospheric
+  - sombre
+  - melancholic
+  - dark
+  - lonely
+  - cold
+  - instrumental
+- title: Odessey and Oracle
+  artist: The Zombies
+  releaseDate: 19 April 1968
+  releaseType: Album
+  averageRating: '4.05'
+  ratingCount: 23k
+  reviewCount: '438'
+  genres:
+    primary:
+    - Psychedelic Pop
+    - Baroque Pop
+    secondary:
+    - Sunshine Pop
+  descriptors:
+  - melodic
+  - bittersweet
+  - love
+  - psychedelic
+  - romantic
+  - spring
+  - peaceful
+  - lush
+- title: Perfect From Now On
+  artist: Built to Spill
+  releaseDate: 28 January 1997
+  releaseType: Album
+  averageRating: '4.05'
+  ratingCount: 21k
+  reviewCount: '207'
+  genres:
+    primary:
+    - Indie Rock
+    - Art Rock
+    secondary:
+    - Post-Rock
+    - Midwest Emo
+    - Psychedelic Rock
+    - Space Rock Revival
+  descriptors:
+  - philosophical
+  - introspective
+  - melancholic
+  - bittersweet
+  - atmospheric
+  - complex
+  - existential
+  - melodic
+- title: Rust Never Sleeps
+  artist: Neil Young
+  releaseDate: 9 July 1979
+  releaseType: Album
+  averageRating: '4.10'
+  ratingCount: 13k
+  reviewCount: '218'
+  genres:
+    primary:
+    - Singer-Songwriter
+    - Folk Rock
+    - Country Rock
+    secondary:
+    - Hard Rock
+    - Acoustic Rock
+  descriptors:
+  - poetic
+  - raw
+  - bittersweet
+  - introspective
+  - rebellious
+  - heavy
+  - passionate
+  - eclectic
+- title: Boris at Last -Feedbacker-
+  artist: Boris
+  releaseDate: 25 December 2003
+  releaseType: Album
+  averageRating: '4.03'
+  ratingCount: 23k
+  reviewCount: '208'
+  genres:
+    primary:
+    - Post-Metal
+    - Drone Metal
+    - Drone
+    secondary:
+    - Noise
+    - Psychedelic Rock
+    - Post-Rock
+  descriptors:
+  - atmospheric
+  - noisy
+  - heavy
+  - epic
+  - dense
+  - hypnotic
+  - repetitive
+  - progressive
+- title: 宇宙 日本 世田谷
+  artist: Fishmans
+  releaseDate: 24 July 1997
+  releaseType: Album
+  averageRating: '4.06'
+  ratingCount: 20k
+  reviewCount: '97'
+  genres:
+    primary:
+    - Dream Pop
+    - Downtempo
+    - Ambient Pop
+    secondary:
+    - Dub
+    - Trip Hop
+    - Neo-Psychedelia
+  descriptors:
+  - soothing
+  - mellow
+  - atmospheric
+  - lush
+  - peaceful
+  - warm
+  - playful
+  - bittersweet
+- title: Acabou chorare
+  artist: Novos Baianos
+  releaseDate: November 1972
+  releaseType: Album
+  averageRating: '4.10'
+  ratingCount: 10k
+  reviewCount: '101'
+  genres:
+    primary:
+    - MPB
+    - Samba
+    secondary:
+    - Samba-rock
+    - Tropicália
+  descriptors:
+  - happy
+  - playful
+  - summer
+  - warm
+  - uplifting
+  - energetic
+  - tropical
+  - melodic
+- title: '"Heroes"'
+  artist: David Bowie
+  releaseDate: 14 October 1977
+  releaseType: Album
+  averageRating: '4.00'
+  ratingCount: 34k
+  reviewCount: '345'
+  genres:
+    primary:
+    - Art Rock
+    secondary:
+    - Ambient
+    - Electronic
+    - Art Pop
+    - Krautrock
+  descriptors:
+  - futuristic
+  - atmospheric
+  - abstract
+  - progressive
+  - cold
+  - anxious
+  - mysterious
+  - complex
+- title: Another Green World
+  artist:
+  releaseDate: 14 November 1975
+  releaseType: Album
+  averageRating: '4.01'
+  ratingCount: 29k
+  reviewCount: '363'
+  genres:
+    primary:
+    - Art Rock
+    - Ambient
+    - Art Pop
+    secondary:
+    - Electronic
+    - Ambient
+    - Art Pop
+    - Progressive Electronic
+    - Experimental Rock
+  descriptors:
+  - peaceful
+  - atmospheric
+  - meditative
+  - surreal
+  - calm
+  - mysterious
+  - futuristic
+  - progressive
+- title: 'Minecraft: Volume Alpha'
+  artist: C418
+  releaseDate: 4 March 2011
+  releaseType: Album
+  averageRating: '4.17'
+  ratingCount: 24k
+  reviewCount: '205'
+  genres:
+    primary:
+    - Ambient
+    - Video Game Music
+    secondary:
+    - Impressionism
+    - Progressive Electronic
+    - Electronic
+    - Neoclassical New Age
+  descriptors:
+  - peaceful
+  - atmospheric
+  - lonely
+  - soothing
+  - instrumental
+  - mellow
+  - soft
+  - meditative
+- title: Yeezus
+  artist: Kanye West
+  releaseDate: 18 June 2013
+  releaseType: Album
+  averageRating: '3.85'
+  ratingCount: 70k
+  reviewCount: '545'
+  genres:
+    primary:
+    - Experimental Hip Hop
+    - Industrial Hip Hop
+    secondary:
+    - Hardcore Hip Hop
+    - Industrial Hip Hop
+    - Electro-Industrial
+  descriptors:
+  - vulgar
+  - manic
+  - aggressive
+  - boastful
+  - sampling
+  - noisy
+  - sexual
+  - angry
+- title: Mount Eerie
+  artist: The Microphones
+  releaseDate: 21 January 2003
+  releaseType: Album
+  averageRating: '4.04'
+  ratingCount: 20k
+  reviewCount: '142'
+  genres:
+    primary:
+    - Avant-Folk
+    - Psychedelic Folk
+    secondary:
+    - Drone
+    - Tribal Ambient
+    - Field Recordings
+    - Musique concrète
+    - Experimental
+  descriptors:
+  - avant-garde
+  - death
+  - nature
+  - atmospheric
+  - concept album
+  - ritualistic
+  - spiritual
+  - existential
+- title: Alive 2007
+  artist: Daft Punk
+  releaseDate: 19 November 2007
+  releaseType: Album
+  averageRating: '4.23'
+  ratingCount: 12k
+  reviewCount: '127'
+  genres:
+    primary:
+    - French House
+    - Mashup
+    - French Electro
+    secondary:
+    - Electro House
+    - Mashup
+    - Progressive House
+  descriptors:
+  - party
+  - futuristic
+  - energetic
+  - mashup
+  - rhythmic
+  - happy
+  - sampling
+  - progressive
+- title: Fear of Music
+  artist: Talking Heads
+  releaseDate: 3 August 1979
+  releaseType: Album
+  averageRating: '4.00'
+  ratingCount: 29k
+  reviewCount: '312'
+  genres:
+    primary:
+    - New Wave
+    - Post-Punk
+    secondary:
+    - Funk Rock
+    - Art Punk
+    - Dance-Punk
+    - Mutant Disco
+  descriptors:
+  - anxious
+  - rhythmic
+  - sarcastic
+  - energetic
+  - playful
+  - quirky
+  - abstract
+  - surreal
+- title: Get Up With It
+  artist: Miles Davis
+  releaseDate: 22 November 1974
+  releaseType: Album
+  averageRating: '4.08'
+  ratingCount: 11k
+  reviewCount: '139'
+  genres:
+    primary:
+    - Jazz Fusion
+    - Jazz-Funk
+    - Avant-Garde Jazz
+    secondary:
+    - Jazz-Rock
+    - Ambient
+    - Avant-Garde Jazz
+    - Krautrock
+    - Psychedelia
+  descriptors:
+  - psychedelic
+  - instrumental
+  - surreal
+  - hypnotic
+  - atmospheric
+  - avant-garde
+  - repetitive
+  - rhythmic
+- title: Head Hunters
+  artist: Herbie Hancock
+  releaseDate: 26 October 1973
+  releaseType: Album
+  averageRating: '4.03'
+  ratingCount: 22k
+  reviewCount: '206'
+  genres:
+    primary:
+    - Jazz-Funk
+    - Jazz Fusion
+    secondary:
+    - P-Funk
+    - Deep Funk
+  descriptors:
+  - instrumental
+  - rhythmic
+  - playful
+  - energetic
+  - happy
+  - improvisation
+  - progressive
+  - uplifting
+- title: Dots and Loops
+  artist: Stereolab
+  releaseDate: 23 September 1997
+  releaseType: Album
+  averageRating: '4.03'
+  ratingCount: 21k
+  reviewCount: '158'
+  genres:
+    primary:
+    - Art Pop
+    - Indietronica
+    - Ambient Pop
+    secondary:
+    - Space Age Pop
+    - Lounge
+    - Neo-Psychedelia
+    - Krautrock
+    - Exotica
+  descriptors:
+  - mellow
+  - futuristic
+  - psychedelic
+  - warm
+  - rhythmic
+  - uncommon time signatures
+  - political
+  - lush
+- title: En el Palacio de Bellas Artes
+  artist: Juan Gabriel
+  releaseDate: 20 December 1990
+  releaseType: Album
+  averageRating: '4.27'
+  ratingCount: 2k
+  reviewCount: '30'
+  genres:
+    primary:
+    - Canción melódica
+    - Mariachi
+    secondary:
+    - Ranchera
+    - Bolero
+    - Latin Pop
+    - Orchestral Music
+  descriptors:
+  - passionate
+  - epic
+  - orchestral
+  - sentimental
+  - love
+  - longing
+  - triumphant
+  - romantic
+- title: The Seer
+  artist: Swans
+  releaseDate: 28 August 2012
+  releaseType: Album
+  averageRating: '4.00'
+  ratingCount: 26k
+  reviewCount: '330'
+  genres:
+    primary:
+    - Experimental Rock
+    - Post-Rock
+    secondary:
+    - Drone
+    - Noise Rock
+    - Neofolk
+    - Totalism
+  descriptors:
+  - apocalyptic
+  - repetitive
+  - epic
+  - ominous
+  - mysterious
+  - dark
+  - ritualistic
+  - atmospheric

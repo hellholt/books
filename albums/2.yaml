@@ -1,0 +1,948 @@
+- title: Modal Soul
+  artist: Nujabes
+  releaseDate: 11 November 2005
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 22k
+  reviewCount: "122"
+  genres:
+    primary:
+      - Jazz Rap
+      - Instrumental Hip Hop
+    secondary:
+      - Deep House
+      - Conscious Hip Hop
+      - Boom Bap
+      - Lo-Fi Hip Hop
+  descriptors:
+    - peaceful
+    - sampling
+    - mellow
+    - soothing
+    - warm
+    - atmospheric
+    - bittersweet
+    - uplifting
+- title: Purple Rain
+  artist: Prince and The Revolution
+  releaseDate: 25 June 1984
+  releaseType: Album
+  averageRating: "4.14"
+  ratingCount: 29k
+  reviewCount: "365"
+  genres:
+    primary:
+      - Pop Rock
+      - Film Soundtrack
+    secondary:
+      - Dance-Pop
+      - Funk Rock
+      - Minneapolis Sound
+      - Synthpop
+      - Progressive Soul
+  descriptors:
+    - sexual
+    - energetic
+    - playful
+    - sensual
+    - romantic
+    - melodic
+    - love
+    - rhythmic
+- title: Bocanada
+  artist: Gustavo Cerati
+  releaseDate: 28 June 1999
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 14k
+  reviewCount: "113"
+  genres:
+    primary:
+      - Downtempo
+      - Art Pop
+      - Neo-Psychedelia
+    secondary:
+      - Trip Hop
+      - Dream Pop
+      - Alternative Dance
+      - Neo-Psychedelia
+      - Alternative Rock
+  descriptors:
+    - atmospheric
+    - sampling
+    - eclectic
+    - poetic
+    - lush
+    - hypnotic
+    - psychedelic
+    - nocturnal
+- title: Ege Bamyası
+  artist: Can
+  releaseDate: October 1972
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 24k
+  reviewCount: "280"
+  genres:
+    primary:
+      - Krautrock
+    secondary:
+      - Psychedelic Rock
+      - Funk Rock
+  descriptors:
+    - rhythmic
+    - surreal
+    - psychedelic
+    - hypnotic
+    - avant-garde
+    - cryptic
+    - mysterious
+    - playful
+- title: Townes Van Zandt
+  artist: Townes Van Zandt
+  releaseDate: September 1969
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 13k
+  reviewCount: "99"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Country
+      - Contemporary Folk
+    secondary: []
+  descriptors:
+    - melancholic
+    - acoustic
+    - poetic
+    - pastoral
+    - bittersweet
+    - mellow
+    - love
+    - romantic
+- title: Construção
+  artist: Chico Buarque
+  releaseDate: November 1971
+  releaseType: Album
+  averageRating: "4.08"
+  ratingCount: 10k
+  reviewCount: "104"
+  genres:
+    primary:
+      - MPB
+      - Singer-Songwriter
+    secondary:
+      - Samba
+      - Brazilian Classical Music
+  descriptors:
+    - political
+    - poetic
+    - urban
+    - protest
+    - conscious
+    - melancholic
+    - existential
+    - serious
+- title: Aja
+  artist: Steely Dan
+  releaseDate: 23 September 1977
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 22k
+  reviewCount: "320"
+  genres:
+    primary:
+      - Jazz-Rock
+      - Yacht Rock
+    secondary:
+      - Funk Rock
+  descriptors:
+    - lush
+    - mellow
+    - complex
+    - soft
+    - warm
+    - nocturnal
+    - melodic
+    - bittersweet
+- title: Stratosphere
+  artist: Duster
+  releaseDate: 24 February 1998
+  releaseType: Album
+  averageRating: "3.97"
+  ratingCount: 31k
+  reviewCount: "253"
+  genres:
+    primary:
+      - Slowcore
+      - Slacker Rock
+    secondary:
+      - Space Rock Revival
+      - Post-Rock
+      - Dream Pop
+  descriptors:
+    - lo-fi
+    - melancholic
+    - space
+    - mellow
+    - atmospheric
+    - warm
+    - lethargic
+    - bittersweet
+- title: Expensive Shit
+  artist: Fela Kuti
+  releaseDate: "1975"
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 13k
+  reviewCount: "89"
+  genres:
+    primary:
+      - Afrobeat
+    secondary:
+      - Jazz-Funk
+  descriptors:
+    - rhythmic
+    - energetic
+    - protest
+    - repetitive
+    - rebellious
+    - conscious
+    - tropical
+    - passionate
+- title: Jane Doe
+  artist: Converge
+  releaseDate: 4 September 2001
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 23k
+  reviewCount: "307"
+  genres:
+    primary:
+      - Mathcore
+      - Metalcore
+    secondary:
+      - Sludge Metal
+      - Hardcore Punk
+  descriptors:
+    - angry
+    - chaotic
+    - aggressive
+    - manic
+    - breakup
+    - noisy
+    - heavy
+    - technical
+- title: Scaring the Hoes
+  artist: JPEGMAFIA
+  releaseDate: 24 March 2023
+  releaseType: Album
+  averageRating: "3.92"
+  ratingCount: 43k
+  reviewCount: "526"
+  genres:
+    primary:
+      - Experimental Hip Hop
+      - Hardcore Hip Hop
+    secondary:
+      - Industrial Hip Hop
+      - Jazz Rap
+      - Glitch Hop
+      - Trap
+      - Electronic Dance Music
+  descriptors:
+    - chaotic
+    - sampling
+    - energetic
+    - noisy
+    - eclectic
+    - dense
+    - raw
+    - playful
+- title: Bottomless Pit
+  artist: Death Grips
+  releaseDate: 6 May 2016
+  releaseType: Album
+  averageRating: "3.95"
+  ratingCount: 37k
+  reviewCount: "175"
+  genres:
+    primary:
+      - Industrial Hip Hop
+      - Abstract Hip Hop
+      - Experimental Hip Hop
+    secondary:
+      - Digital Hardcore
+      - Noise Rock
+      - Glitch Hop
+      - Electro-Industrial
+      - Synth Punk
+  descriptors:
+    - aggressive
+    - chaotic
+    - manic
+    - noisy
+    - energetic
+    - vulgar
+    - cryptic
+    - nihilistic
+- title: Artaud
+  artist: Pescado Rabioso
+  releaseDate: 6 October 1973
+  releaseType: Album
+  averageRating: "4.07"
+  ratingCount: 12k
+  reviewCount: "119"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Folk Rock
+      - Art Rock
+    secondary:
+      - Psychedelic Rock
+      - Psychedelic Folk
+      - Blues Rock
+      - Progressive Folk
+  descriptors:
+    - poetic
+    - philosophical
+    - mellow
+    - psychedelic
+    - melancholic
+    - autumn
+    - surreal
+    - melodic
+- title: Treasure
+  artist: Cocteau Twins
+  releaseDate: 12 November 1984
+  releaseType: Album
+  averageRating: "3.99"
+  ratingCount: 27k
+  reviewCount: "268"
+  genres:
+    primary:
+      - Dream Pop
+      - Ethereal Wave
+    secondary:
+      - Gothic Rock
+  descriptors:
+    - ethereal
+    - atmospheric
+    - mysterious
+    - cryptic
+    - lush
+    - nocturnal
+    - melodic
+    - hypnotic
+- title: Elliott Smith
+  artist: Elliott Smith
+  releaseDate: 21 July 1995
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 22k
+  reviewCount: "201"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Indie Folk
+    secondary: []
+  descriptors:
+    - melancholic
+    - acoustic
+    - drugs
+    - lonely
+    - lo-fi
+    - poetic
+    - sad
+    - depressive
+- title: Art Blakey and The Jazz Messengers [Moanin']
+  artist: null
+  releaseDate: January 1959
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 13k
+  reviewCount: "128"
+  genres:
+    primary:
+      - Hard Bop
+    secondary: []
+  descriptors:
+    - improvisation
+    - instrumental
+    - acoustic
+    - rhythmic
+    - warm
+    - passionate
+    - energetic
+    - playful
+- title: Voodoo
+  artist: D'Angelo
+  releaseDate: 25 January 2000
+  releaseType: Album
+  averageRating: "4.04"
+  ratingCount: 17k
+  reviewCount: "146"
+  genres:
+    primary:
+      - Neo-Soul
+    secondary:
+      - Funk
+      - Contemporary R&B
+      - Psychedelic Soul
+      - Smooth Soul
+      - Hip Hop Soul
+  descriptors:
+    - romantic
+    - sensual
+    - sexual
+    - rhythmic
+    - mellow
+    - urban
+    - love
+    - passionate
+- title: KIDS SEE GHOSTS
+  artist: KIDS SEE GHOSTS
+  releaseDate: 8 June 2018
+  releaseType: Album
+  averageRating: "3.88"
+  ratingCount: 52k
+  reviewCount: "361"
+  genres:
+    primary:
+      - Pop Rap
+      - Experimental Hip Hop
+    secondary:
+      - Neo-Psychedelia
+      - Art Pop
+      - Alternative R&B
+  descriptors:
+    - spiritual
+    - psychedelic
+    - uplifting
+    - sampling
+    - introspective
+    - passionate
+    - bittersweet
+    - eclectic
+- title: Sometimes I Might Be Introvert
+  artist: Little Simz
+  releaseDate: 3 September 2021
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 26k
+  reviewCount: "194"
+  genres:
+    primary:
+      - Conscious Hip Hop
+    secondary:
+      - Neo-Soul
+      - Jazz Rap
+      - Orchestral Music
+  descriptors:
+    - lush
+    - orchestral
+    - introspective
+    - conscious
+    - eclectic
+    - uplifting
+    - triumphant
+    - rhythmic
+- title: First Utterance
+  artist: Comus
+  releaseDate: 19 February 1971
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 17k
+  reviewCount: "273"
+  genres:
+    primary:
+      - Progressive Folk
+      - Psychedelic Folk
+      - Wyrd Folk
+    secondary:
+      - Avant-Folk
+  descriptors:
+    - pagan
+    - manic
+    - ritualistic
+    - forest
+    - disturbing
+    - psychedelic
+    - progressive
+    - dark
+- title: Curtis
+  artist: Curtis Mayfield
+  releaseDate: September 1970
+  releaseType: Album
+  averageRating: "4.06"
+  ratingCount: 12k
+  reviewCount: "125"
+  genres:
+    primary:
+      - Chicago Soul
+      - Progressive Soul
+    secondary:
+      - Funk
+      - Psychedelic Soul
+  descriptors:
+    - conscious
+    - passionate
+    - uplifting
+    - political
+    - warm
+    - rhythmic
+    - lush
+    - urban
+- title: Everybody Knows This Is Nowhere
+  artist: Neil Young
+  releaseDate: 14 May 1969
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 18k
+  reviewCount: "298"
+  genres:
+    primary:
+      - Country Rock
+      - Singer-Songwriter
+    secondary:
+      - Folk Rock
+      - Hard Rock
+  descriptors:
+    - bittersweet
+    - melancholic
+    - pastoral
+    - raw
+    - warm
+    - melodic
+    - romantic
+    - passionate
+- title: A Tábua de Esmeralda
+  artist: Jorge Ben
+  releaseDate: May 1974
+  releaseType: Album
+  averageRating: "4.07"
+  ratingCount: 9k
+  reviewCount: "97"
+  genres:
+    primary:
+      - MPB
+      - Samba-rock
+    secondary:
+      - Samba Soul
+      - Psychedelic Pop
+  descriptors:
+    - warm
+    - tropical
+    - uplifting
+    - summer
+    - playful
+    - occult
+    - lush
+    - happy
+- title: Let My Children Hear Music
+  artist: Charles Mingus
+  releaseDate: February 1972
+  releaseType: Album
+  averageRating: "4.07"
+  ratingCount: 9k
+  reviewCount: "69"
+  genres:
+    primary:
+      - Third Stream
+      - Experimental Big Band
+    secondary:
+      - Progressive Big Band
+  descriptors:
+    - instrumental
+    - complex
+    - avant-garde
+    - energetic
+    - dense
+    - improvisation
+    - technical
+    - progressive
+- title: The Forever Story
+  artist: JID
+  releaseDate: 26 August 2022
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 22k
+  reviewCount: "172"
+  genres:
+    primary:
+      - Conscious Hip Hop
+    secondary:
+      - Trap
+      - Neo-Soul
+      - Jazz Rap
+      - Hardcore Hip Hop
+  descriptors:
+    - sampling
+    - conscious
+    - urban
+    - introspective
+    - boastful
+    - rhythmic
+    - crime
+    - energetic
+- title: Selling England by the Pound
+  artist: Genesis
+  releaseDate: 12 October 1973
+  releaseType: Album
+  averageRating: "4.01"
+  ratingCount: 23k
+  reviewCount: "394"
+  genres:
+    primary:
+      - Symphonic Prog
+      - Progressive Rock
+    secondary:
+      - English Folk Music
+  descriptors:
+    - epic
+    - complex
+    - pastoral
+    - melodic
+    - medieval
+    - progressive
+    - satirical
+    - technical
+- title: Twin Peaks
+  artist: Angelo Badalamenti
+  releaseDate: 11 September 1990
+  releaseType: Album
+  averageRating: "4.18"
+  ratingCount: 16k
+  reviewCount: "117"
+  genres:
+    primary:
+      - Television Music
+      - Dark Jazz
+      - Ambient
+    secondary:
+      - Dream Pop
+      - Lounge
+      - Ambient
+      - Crime Jazz
+  descriptors:
+    - mysterious
+    - nocturnal
+    - atmospheric
+    - ominous
+    - suspenseful
+    - dark
+    - surreal
+    - ethereal
+- title: Hellfire
+  artist: black midi
+  releaseDate: 15 July 2022
+  releaseType: Album
+  averageRating: "3.94"
+  ratingCount: 33k
+  reviewCount: "368"
+  genres:
+    primary:
+      - Avant-Prog
+      - Brutal Prog
+    secondary:
+      - Jazz-Rock
+      - Art Rock
+      - Vaudeville
+  descriptors:
+    - infernal
+    - chaotic
+    - complex
+    - technical
+    - manic
+    - dense
+    - progressive
+    - concept album
+- title: Sign "☮︎" the Times
+  artist: Prince
+  releaseDate: 30 March 1987
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 15k
+  reviewCount: "233"
+  genres:
+    primary:
+      - Contemporary R&B
+      - Funk
+    secondary:
+      - Synth Funk
+      - Soul
+      - Minneapolis Sound
+      - Funk
+      - Progressive Soul
+  descriptors:
+    - eclectic
+    - playful
+    - sexual
+    - passionate
+    - warm
+    - sensual
+    - rhythmic
+    - love
+- title: Have One on Me
+  artist: Joanna Newsom
+  releaseDate: 23 February 2010
+  releaseType: Album
+  averageRating: "4.04"
+  ratingCount: 13k
+  reviewCount: "227"
+  genres:
+    primary:
+      - Chamber Folk
+      - Singer-Songwriter
+      - Progressive Folk
+    secondary: []
+  descriptors:
+    - poetic
+    - pastoral
+    - lush
+    - passionate
+    - warm
+    - complex
+    - autumn
+    - melodic
+- title: A Crow Looked at Me
+  artist: Mount Eerie
+  releaseDate: 24 March 2017
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 23k
+  reviewCount: "303"
+  genres:
+    primary:
+      - Singer-Songwriter
+      - Indie Folk
+    secondary:
+      - Slowcore
+  descriptors:
+    - death
+    - love
+    - introspective
+    - melancholic
+    - sad
+    - lonely
+    - raw
+    - sombre
+- title: 加爾基 精液 栗ノ花
+  artist: 椎名林檎
+  releaseDate: 23 February 2003
+  releaseType: Album
+  averageRating: "4.03"
+  ratingCount: 15k
+  reviewCount: "104"
+  genres:
+    primary:
+      - Art Pop
+      - Art Rock
+      - Progressive Pop
+    secondary:
+      - Chamber Pop
+      - Jazz Pop
+      - Shimokita-kei
+      - Noise Pop
+      - Progressive Pop
+  descriptors:
+    - eclectic
+    - dense
+    - playful
+    - lush
+    - anxious
+    - complex
+    - melodic
+    - progressive
+- title: Sound of Silver
+  artist: LCD Soundsystem
+  releaseDate: 12 March 2007
+  releaseType: Album
+  averageRating: "3.96"
+  ratingCount: 31k
+  reviewCount: "264"
+  genres:
+    primary:
+      - Indietronica
+      - Dance-Punk Revival
+      - Dance-Punk
+    secondary:
+      - New Rave
+      - Alternative Dance
+      - Mutant Disco
+      - Post-Punk Revival
+      - Krautrock
+  descriptors:
+    - rhythmic
+    - energetic
+    - repetitive
+    - bittersweet
+    - urban
+    - sarcastic
+    - introspective
+    - playful
+- title: Some Rap Songs
+  artist: Earl Sweatshirt
+  releaseDate: 30 November 2018
+  releaseType: Album
+  averageRating: "3.91"
+  ratingCount: 39k
+  reviewCount: "309"
+  genres:
+    primary:
+      - Abstract Hip Hop
+      - Experimental Hip Hop
+    secondary:
+      - Jazz Rap
+      - Drumless
+      - Glitch Hop
+  descriptors:
+    - lo-fi
+    - introspective
+    - sampling
+    - depressive
+    - death
+    - abstract
+    - lethargic
+    - deadpan
+- title: Dragon New Warm Mountain I Believe in You
+  artist: Big Thief
+  releaseDate: 11 February 2022
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 23k
+  reviewCount: "213"
+  genres:
+    primary:
+      - Indie Folk
+      - Folk Rock
+      - Americana
+    secondary:
+      - Americana
+      - Indie Rock
+      - Alt-Country
+      - Singer-Songwriter
+      - Neo-Psychedelia
+  descriptors:
+    - eclectic
+    - pastoral
+    - soothing
+    - bittersweet
+    - love
+    - peaceful
+    - poetic
+    - longing
+- title: Blue Train
+  artist: John Coltrane
+  releaseDate: January 1958
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 19k
+  reviewCount: "175"
+  genres:
+    primary:
+      - Hard Bop
+    secondary: []
+  descriptors:
+    - instrumental
+    - improvisation
+    - energetic
+    - acoustic
+    - technical
+    - melodic
+    - uplifting
+    - nocturnal
+- title: The Velvet Rope
+  artist: null
+  releaseDate: 7 October 1997
+  releaseType: Album
+  averageRating: "4.05"
+  ratingCount: 11k
+  reviewCount: "89"
+  genres:
+    primary:
+      - Contemporary R&B
+      - Art Pop
+    secondary:
+      - Neo-Soul
+      - Trip Hop
+      - Dance-Pop
+      - Hip Hop Soul
+      - Art Pop
+  descriptors:
+    - introspective
+    - sexual
+    - sensual
+    - nocturnal
+    - LGBTQ
+    - passionate
+    - concept album
+    - rhythmic
+- title: 'The Olatunji Concert: The Last Live Recording'
+  artist: John Coltrane
+  releaseDate: 25 September 2001
+  releaseType: Album
+  averageRating: "4.22"
+  ratingCount: 5k
+  reviewCount: "94"
+  genres:
+    primary:
+      - Free Jazz
+    secondary:
+      - Spiritual Jazz
+  descriptors:
+    - chaotic
+    - lo-fi
+    - noisy
+    - avant-garde
+    - improvisation
+    - passionate
+    - instrumental
+    - energetic
+- title: Third
+  artist: Portishead
+  releaseDate: 28 April 2008
+  releaseType: Album
+  averageRating: "3.98"
+  ratingCount: 26k
+  reviewCount: "376"
+  genres:
+    primary:
+      - Electronic
+      - Experimental Rock
+      - Post-Rock
+    secondary:
+      - Krautrock
+      - Post-Industrial
+      - Trip Hop
+      - Post-Rock
+  descriptors:
+    - anxious
+    - dark
+    - mysterious
+    - atmospheric
+    - cold
+    - sombre
+    - introspective
+    - mechanical
+- title: None So Vile
+  artist: Cryptopsy
+  releaseDate: 3 July 1996
+  releaseType: Album
+  averageRating: "4.02"
+  ratingCount: 15k
+  reviewCount: "229"
+  genres:
+    primary:
+      - Brutal Death Metal
+      - Technical Death Metal
+    secondary: []
+  descriptors:
+    - aggressive
+    - manic
+    - technical
+    - heavy
+    - violence
+    - chaotic
+    - death
+    - misanthropic
